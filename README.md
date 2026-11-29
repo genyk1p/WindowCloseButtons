@@ -2,6 +2,8 @@
 
 A close button «×» in the windows of Kerbal Space Program 1.12 that close only by the second press of their toolbar button.
 
+Forum thread: https://forum.kerbalspaceprogram.com/topic/232241-112x-window-close-buttons-030-a-close-button-for-the-stock-toolbar-app-windows-and-kerbalisms-monitor/
+
 ## What it does
 
 - **Stock app windows** — every app of the toolbar: messages, resources, the alarm clock, action groups, contracts, the
