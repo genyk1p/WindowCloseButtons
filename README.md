@@ -35,7 +35,7 @@ No settings.
 
 ## Installation
 
-- **CKAN:** search for "Window Close Buttons" (once it is indexed).
+- **CKAN:** search for "Window Close Buttons".
 - **By hand:** download the zip from [Releases](https://github.com/genyk1p/WindowCloseButtons/releases) and copy
   `GameData/WindowCloseButtons` into the game's `GameData` folder. Install Harmony 2 as well if you do not have it yet.
 
