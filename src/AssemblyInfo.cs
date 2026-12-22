@@ -1,1 +1,1 @@
-[assembly: KSPAssembly("WindowCloseButtons", 0, 3, 1)]
+[assembly: KSPAssembly("WindowCloseButtons", 0, 3, 2)]

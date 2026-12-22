@@ -135,6 +135,11 @@ namespace WindowCloseButtons
                 try { PlaceBottom(root, cross); }
                 catch (Exception e) { Once(key + "/place", $"{key}: placing the bottom left close button failed — {e}"); }
             }
+            if (frame is AlarmClockUIFrame alarm)
+            {
+                try { FoldedAlarmPane.Attach(alarm); }
+                catch (Exception e) { Once(key + "/pane", $"{key}: hiding the folded «Add alarm» panel failed — {e}"); }
+            }
             if (!top && !bottom) return;
             if (Decorated.Add(key))
                 Log.Info($"close buttons added: {key} (frame {root.rect.width:F0} x {root.rect.height:F0})");
